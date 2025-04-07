@@ -1,0 +1,4 @@
+[upstream.fly]
+  url = "https://api.fly.io/prometheus/${ORG}/federate"
+  headers = { "Authorization" = "${AUTH_TOKEN}" }
+
